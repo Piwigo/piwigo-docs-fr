@@ -188,6 +188,8 @@ Sauf mention contraire explicite, les services de support n’incluent pas :
 - les développements spécifiques ou modifications du code source de Piwigo,
 - les interventions sur des plugins ou composants non couverts par l’offre souscrite.
 
+Les services de support s’appliquent uniquement aux installations utilisant la dernière version stable de Piwigo. À la sortie d’une nouvelle version majeure (de 16 à 17 par exemple), l’utilisateur dispose d’un délai de 2 semaines pour effectuer la mise à jour.
+
 Toute intervention en dehors du périmètre du support pourra faire l’objet d’une facturation complémentaire.
 
 ### 12.3 Code modifié et environnements spécifiques
