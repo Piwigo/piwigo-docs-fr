@@ -1,9 +1,11 @@
 ---
 title: "Historique des modifications"
-description: "25/11/2026: Ajoute une clause dans les CGU : comptes administrateurs nominatifs"
+description: "28/12/2026 : Ajoute une clause dans les CGU : support réservé aux Piwigo à jour (installations auto-hébergées)"
 ---
 
 # Historique des modifications
+
+28/12/2026 : Ajoute une clause dans les CGU : support réservé aux Piwigo à jour (installations auto-hébergées)
 
 25/11/2026: Ajoute une clause dans les CGU : comptes administrateurs nominatifs
 
